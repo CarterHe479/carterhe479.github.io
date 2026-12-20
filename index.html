@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="theme-color" content="#040917">
+ <meta name="description" content="和爽 Carter He，抖音集团广告算法工程师。研究大规模推荐系统、强化学习和 AI 智能体。教育背景、学术论文、工作经历和兴趣爱好。">
+ <title>Carter He 和爽 · 个人主页</title>
+ <link rel="icon" href="assets/ch.svg">
+ <link rel="preload" as="image" href="assets/yulong.webp">
+ <link rel="stylesheet" href="style.css">
+ <script defer src="main.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+ <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+ <symbol id="git" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .6A11.65 11.65 0 0 0 8.32 23.3c.58.11.8-.25.8-.56v-2.17c-3.25.71-3.94-1.38-3.94-1.38-.52-1.36-1.3-1.72-1.3-1.72-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.8 2.74 1.28 3.41.98.11-.76.41-1.28.74-1.57-2.59-.29-5.32-1.29-5.32-5.76 0-1.28.46-2.33 1.21-3.15-.12-.29-.52-1.48.12-3.09 0 0 .98-.31 3.2 1.2a11.3 11.3 0 0 1 5.83 0c2.23-1.51 3.2-1.2 3.2-1.2.65 1.61.25 2.8.13 3.09.75.82 1.2 1.87 1.2 3.15 0 4.48-2.73 5.46-5.33 5.75.42.37.79 1.08.79 2.17v3.21c0 .31.21.68.81.56A11.65 11.65 0 0 0 12 .6Z"/></symbol>
+ <symbol id="in" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M3 1.5A1.5 1.5 0 0 0 1.5 3v18A1.5 1.5 0 0 0 3 22.5h18a1.5 1.5 0 0 0 1.5-1.5V3A1.5 1.5 0 0 0 21 1.5ZM5 9h3v10H5Zm1.5-4.9a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6ZM10 9h3v1.4h.04C13.5 9.55 14.5 8.76 16 8.76c3.15 0 3.6 2 3.6 4.69V19h-3.1v-5c0-1.23-.05-2.55-1.66-2.55-1.66 0-1.76 1.41-1.76 2.49V19H10Z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+ <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+ <symbol id="world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
+</svg>
+<header>
+ <div class="wrap bar">
+  <a href="#home" class="brand"><img src="assets/ch.svg" width="40" height="32" alt="">Carter He</a>
+  <nav id="menu" aria-label="导航">
+   <a href="#home" aria-current="location" data-en="Home">首页</a>
+   <a href="#education" data-en="Education">教育背景</a>
+   <a href="#research" data-en="Research">学术研究</a>
+   <a href="#experience" data-en="Experience">工作经历</a>
+   <a href="#interests" data-en="Interests">兴趣爱好</a>
+  </nav>
+  <div class="utils">
+   <button id="language" aria-label="Switch to English"><svg><use href="#world"/></svg><span data-en="中文">EN</span></button>
+   <button class="contact" data-contact><span data-en="Contact">联系我</span><svg><use href="#out"/></svg></button>
+   <button class="hamburger" aria-expanded="false" aria-controls="menu" aria-label="菜单"><i></i><i></i></button>
+  </div>
+ </div>
+</header>
+<main>
+ <section id="home">
+  <div class="landscape" aria-hidden="true">
+   <img class="current" src="assets/yulong.webp" alt="" fetchpriority="high">
+   <img src="assets/new-york.webp" alt="" fetchpriority="low">
+   <img src="assets/beijing.webp" alt="" fetchpriority="low">
+   <div class="sky"></div>
+  </div>
+  <div class="wrap intro">
+   <div class="profile">
+    <div class="salute"><span data-en="Hi, I’m Shuang He">你好，我是和爽</span><b aria-hidden="true"></b></div>
+    <h1>Carter He<span>.</span></h1>
+    <p class="role"><span data-en="Ads ML Engineer">广告算法工程师</span> <em>@</em> <span data-en="Douyin Group">抖音集团</span></p>
+    <p class="bio" data-en="From Lijiang to New York, now based in Beijing. I work on large-scale recommender systems, reinforcement learning and AI agents.">从丽江到纽约，现居北京。<br>专注于大规模推荐系统、强化学习与 AI 智能体。</p>
+    <div class="actions">
+     <a class="primary" id="cv" download href="Carter-He-CV-zh.pdf"><svg><use href="#download"/></svg><span data-en="Download CV">下载简历</span></a>
+     <a class="social" href="https://github.com/CarterHe479" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg><use href="#git"/></svg></a>
+     <a class="social" href="https://www.linkedin.com/in/carter-shuang-he" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg><use href="#in"/></svg></a>
+     <a class="social" href="mailto:sh2646@cornell.edu" aria-label="Email" title="sh2646@cornell.edu"><svg><use href="#mail"/></svg></a>
+    </div>
+   </div>
+   <div class="hero-bottom">
+    <a class="scroll" href="#education"><i></i>SCROLL DOWN</a>
+    <div class="scenes" role="group" aria-label="风景切换">
+     <span class="place" aria-live="polite"><svg><use href="#pin"/></svg><span id="place">玉龙雪山，丽江</span></span>
+     <span class="counter"><span id="number">01</span><i></i>03</span>
+     <button aria-label="上一幅" class="prev"><svg><use href="#next"/></svg></button>
+     <button aria-label="下一幅" class="next"><svg><use href="#next"/></svg></button>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="wrap block" id="education">
+  <h2><span data-en="Education">教育背景</span><small>Education</small></h2>
+  <div class="schools">
+   <article>
+    <div class="school"><img src="assets/cornell.svg" alt=""><div><h3 data-en="Cornell University">康奈尔大学</h3><span data-en="Cornell Tech · New York">Cornell University</span></div></div>
+    <h4 data-en="Master’s in Information Science">信息科学硕士</h4>
+    <p data-en="Health Tech · Merit Scholarship · Teaching Assistant">健康科技方向 · 新生荣誉奖学金 · 优秀课程助教</p>
+    <div class="meta"><time>2024.08 – 2026.06</time><span data-en="New York">纽约</span></div>
+   </article>
+   <article>
+    <div class="school"><img src="assets/sustech.png" alt=""><div><h3 data-en="SUSTech">南方科技大学</h3><span>Southern University of Science and Technology</span></div></div>
+    <h4 data-en="B.Eng. in Biomedical Engineering">生物医学工程学士</h4>
+    <p data-en="Top Ten Graduates · President’s Scholarship">十佳毕业生 · 新生校长奖学金 · 优秀学生骨干</p>
+    <div class="meta"><time>2020.09 – 2024.06</time><span data-en="Shenzhen">深圳</span></div>
+   </article>
+   <article>
+    <div class="school"><img src="assets/berkeley.svg" alt=""><div><h3 data-en="UC Berkeley">加州大学伯克利分校</h3><span>University of California, Berkeley</span></div></div>
+    <h4 data-en="Exchange Student">交流学习</h4>
+    <p data-en="Probability and statistics · AI for healthcare · Causal inference">概率统计 · 人工智能 · 因果推理</p>
+    <div class="meta"><time>2023.08 – 2023.12</time><span data-en="Berkeley">伯克利</span></div>
+   </article>
+  </div>
+ </section>
+ <section class="wrap block" id="research">
+  <h2><span data-en="Research">学术研究</span><small>Research</small></h2>
+  <a class="paper" href="https://doi.org/10.1145/3842436.3843801" target="_blank" rel="noopener">
+   <div class="venue">ACM HumanSys <time>2026</time><span data-en="First author">第一作者</span></div>
+   <div><h3>RadarAgent: Agentic Tool Utilization for Radar-to-Language Understanding</h3>
+   <p data-en="RadarAgent calls signal-processing tools to describe human motion from mmWave radar point clouds. It raised BERTScore from 83.3 to 90.7 over RadarLLM without radar-token pretraining.">我们让大模型调用信号处理工具，把毫米波雷达点云转换为动作描述。无需预训练雷达分词器，BERTScore 从基线模型 RadarLLM 的 83.3 提升到 90.7。</p></div>
+   <svg><use href="#out"/></svg>
+  </a>
+  <a class="paper" href="https://arxiv.org/abs/2509.09823" target="_blank" rel="noopener">
+   <div class="venue"><strong data-en="arXiv preprint">arXiv 预印本</strong> <time>2025</time><span data-en="Third author">第三作者</span></div>
+   <div><h3>SoilSound: Smartphone-based Soil Moisture Estimation</h3>
+   <p data-en="SoilSound uses a phone’s speaker and microphone to measure soil moisture from acoustic reflections, without probes or calibration. Across 10 outdoor sites, the mean absolute error was 2.39%.">我们用手机扬声器发出扫频声，麦克风接收土壤表面的回声，再由手机上的神经网络估算土壤含水量。无需插入探针或预先校准，在 10 个户外地点的测试中，平均绝对误差为 2.39%。</p></div>
+   <svg><use href="#out"/></svg>
+  </a>
+  <a class="paper" href="https://www.nature.com/articles/s41551-023-01092-4" target="_blank" rel="noopener">
+   <div class="venue">Nature Biomedical Engineering <time>2023</time><span data-en="Co-author">共同作者</span></div>
+   <div><h3>Multiplexed discrimination of SARS-CoV-2 variants via plasmonic-enhanced fluorescence in a portable and automated device</h3>
+   <p data-en="I worked on fluorescence signal analysis for a portable diagnostic device. Our team brought automated testing and variant identification into one instrument.">本科期间，我参与了便携式检测仪的荧光信号分析工作。团队把样本检测和变异株识别整合进同一台自动化设备。</p></div>
+   <svg><use href="#out"/></svg>
+  </a>
+ </section>
+ <section class="wrap block" id="experience">
+  <h2><span data-en="Experience">工作经历</span><small>Experience</small></h2>
+  <div class="jobs">
+   <article>
+    <time>2026.06 — <span data-en="Present">至今</span></time>
+    <div><h3 data-en="Douyin Group">抖音集团</h3><h4 data-en="Ads ML Engineer · Beijing">广告算法工程师 · 北京</h4>
+    <p data-en="I work on bringing large recommendation models to production at Douyin Ads. I study scaling laws to find the balance between model size and training data that maximizes recommendation quality for a given compute budget.">推动大规模推荐模型（Large Recommendation Models）在抖音广告场景中落地。研究广告推荐模型的缩放规律（Scaling&nbsp;Laws），探索模型规模与训练数据量的最优配比，力求在给定算力预算下将推荐效果推向极限。</p></div>
+   </article>
+   <article>
+    <time>2025.05 — 2025.08</time>
+    <div><h3 data-en="Alibaba · Taobao & Tmall Group">阿里巴巴 · 淘天集团</h3><h4 data-en="Search Algorithm Intern · Hangzhou">搜索算法实习生 · 杭州</h4>
+    <p data-en="I used HSTU to model long sequences of user behavior for Tmall search and helped pretrain a generative recommendation model.">在天猫搜索排序中，用 HSTU 对用户长期行为序列建模，识别兴趣变化，并参与生成式推荐模型的预训练。</p></div>
+   </article>
+   <article>
+    <time>2024.11 — 2025.02</time>
+    <div><h3 data-en="Xiaomi">小米科技</h3><h4 data-en="Ads Algorithm Intern · Beijing">广告算法实习生 · 北京</h4>
+    <p data-en="I developed multi-task models for click and conversion prediction and led experiments to calibrate click probabilities across ad placements.">参与广告点击率与转化率的多任务建模，负责不同广告位的点击率校准实验，让预估概率更接近实际表现。</p></div>
+   </article>
+   <article>
+    <time>2023.10 — 2024.02</time>
+    <div><h3>Nightingale Open Science</h3><h4 data-en="Data Science Intern · San Francisco Bay Area">数据科学实习生 · 旧金山湾区</h4>
+    <p data-en="I built a pipeline for electronic health records and X-rays and tested how combining the two data sources changed model performance.">搭建电子病历和 X 光影像的数据处理流程，用消融实验评估两种信息各自对模型的贡献。</p></div>
+   </article>
+  </div>
+ </section>
+ <section class="wrap block" id="interests">
+  <h2><span data-en="Interests">兴趣爱好</span><small>Interests</small></h2>
+  <div class="hobbies">
+   <article><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><path d="M6.8 6.8 25.2 25.2M6.8 25.2 25.2 6.8M3 15.5A13 13 0 0 0 15.5 3m1 26A13 13 0 0 1 29 16.5"/></svg><h3 data-en="Basketball">篮球</h3><p data-en="Basketball was part of my life at SUSTech, alongside student events and public speaking competitions.">在南科大，除了筹办书院活动、参加英语演讲比赛，我也会换上球衣，和同学们一起打校园篮球赛。</p></article>
+   <article><svg viewBox="0 0 32 32"><path d="M3 5v22h26M7 20l6-8 5 4L28 6m-7 0h7v7"/></svg><h3 data-en="Quantitative investing">量化投资</h3><p data-en="I backtest trading strategies and use reinforcement learning to explore what happens to a strategy when market conditions change.">我喜欢写代码回测交易策略，也用强化学习研究市场环境变化时，交易策略该怎么调整。</p></article>
+   <article><svg viewBox="0 0 32 32"><path d="M5 9 16 3l11 6v14l-11 6-11-6ZM5 9l11 6 11-6M16 15v14M10.5 6l11 6v6"/></svg><h3 data-en="Building products">做产品</h3><p data-en="At university, I co-founded a campus marketplace with friends. Our idea for making used goods easier to trade reached over 3,000 users.">大学时和伙伴们做过一个校园二手交易平台。最初只想让同学们更容易转卖闲置物品，后来有了 3,000 多名用户。</p></article>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap"><span>© 2026 Carter He</span><button data-contact><span data-en="Get in touch">联系我</span> ↗</button><a href="#home"><span data-en="Back to top">回到顶部</span> ↑</a></div></footer>
+<dialog aria-labelledby="contacttitle">
+ <button class="close" aria-label="关闭">×</button>
+ <h2 id="contacttitle" data-en="Get in touch">联系我</h2>
+ <p data-en="I’d love to hear about your work in recommendation, AI agents or health tech.">欢迎交流推荐系统、智能体和健康科技。</p>
+ <div class="email"><a href="mailto:sh2646@cornell.edu">sh2646@cornell.edu</a><button id="copy" aria-live="polite" data-en="Copy">复制邮箱</button></div>
+ <a class="external" href="https://www.linkedin.com/in/carter-shuang-he" target="_blank" rel="noopener">LinkedIn ↗</a>
+ <a class="external" href="https://github.com/CarterHe479" target="_blank" rel="noopener">GitHub ↗</a>
+</dialog>
+</body>
+</html>
